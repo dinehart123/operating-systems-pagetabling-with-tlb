@@ -1,5 +1,3 @@
-# Ethan Dinehart
-# 132223790
 
 CXX=g++ 														
 
